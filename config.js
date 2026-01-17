@@ -2,7 +2,7 @@
 // API Configuration
 // Backend service URL (automatically configured)
 const CONFIG = {
-    API_URL: "https://webapi01322d53531a4f1e94673650.up.railway.app"
+    API_URL: "https://webapi01322d53531a4f1e94673650-production.up.railway.app"
 };
 
 // Ensure CONFIG is globally accessible
